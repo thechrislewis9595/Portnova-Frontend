@@ -16,7 +16,7 @@ const deals: Deal[] = [
     id: 1,
     title: "Men's Caps",
     discount: 'Up to 40% OFF',
-    image: '/assets/images/deals/cap.png',
+    image: '/assets/images/deals/men-cap.png',
     link: '/products/men-caps',
   },
   {
