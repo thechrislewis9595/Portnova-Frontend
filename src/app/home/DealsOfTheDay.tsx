@@ -21,10 +21,10 @@ const deals: Deal[] = [
   },
   {
     id: 2,
-    title: "Women's Watches",
+    title: "Women's Caps",
     discount: 'Up to 30% OFF',
-    image: '/assets/images/deals/watch.png',
-    link: '/products/women-watches',
+    image: '/assets/images/deals/women-cap.webp',
+    link: '/products/women-caps',
   },
 ];
 
